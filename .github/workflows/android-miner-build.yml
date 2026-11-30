@@ -105,7 +105,7 @@ jobs:
     defaults:
       run:
         shell: cmd
-        working-directory: contrib/wam-miner-android
+        working-directory: contrib\wam-miner-android
 
     steps:
       - name: Checkout Repository
@@ -118,7 +118,7 @@ jobs:
           path: contrib/wam-miner-android/app/build/outputs/apk/release
 
       - name: Start Appium & Run Sanity Suite (app_sanity.xml)
-        working-directory: contrib/wam-miner-android/ui-tests
+        working-directory: contrib\wam-miner-android\ui-tests
         run: |
           @echo off
           setlocal enabledelayedexpansion
